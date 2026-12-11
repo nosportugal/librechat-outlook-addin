@@ -25,7 +25,7 @@
     "eslint": "^10.16.0",
     "globals": "^17.11.0",
     "html-webpack-plugin": "^5.6.0",
-    "jimp": "^1.6.1",
+    "jimp": "^2.3.0",
     "jsdom": "^30.0.1",
     "style-loader": "^4.0.0",
     "vitest": "^4.1.11",
