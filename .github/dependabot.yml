@@ -1,3 +1,5 @@
+# Managed by nosportugal/nosi-global-configs (global/dependabot)
+# Do not remove this header — removing it stops automated Dependabot config updates from syncing to this repo.
 version: 2
 
 # CI and developer-tooling updates (GitHub Actions, pre-commit hooks, and
