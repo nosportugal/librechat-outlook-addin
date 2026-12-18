@@ -17,19 +17,12 @@
 const path = require("path");
 const fs = require("fs");
 const {Jimp, loadFont, measureText, JimpMime} = require("jimp");
-
-// Font files bundled with @jimp/plugin-print (v1 removed the FONT_SANS_* constants).
-const FONT_DIR = path.join(
-  path.dirname(require.resolve("@jimp/plugin-print")),
-  "../..",
-  "fonts/open-sans",
-);
-const FONT_PATH = (size, color) =>
-  path.join(
-    FONT_DIR,
-    `open-sans-${size}-${color}`,
-    `open-sans-${size}-${color}.fnt`,
-  );
+const {
+  SANS_64_WHITE,
+  SANS_32_WHITE,
+  SANS_16_WHITE,
+  SANS_8_WHITE,
+} = require("jimp/fonts");
 
 const DIST_ASSETS = path.join(__dirname, "..", "dist", "assets");
 
@@ -45,10 +38,10 @@ const LABELS = {
 
 // Largest-to-smallest so we can pick the biggest font that fits the band.
 const FONTS = [
-  [FONT_PATH(64, "white"), 64],
-  [FONT_PATH(32, "white"), 32],
-  [FONT_PATH(16, "white"), 16],
-  [FONT_PATH(8, "white"), 8],
+  [SANS_64_WHITE, 64],
+  [SANS_32_WHITE, 32],
+  [SANS_16_WHITE, 16],
+  [SANS_8_WHITE, 8],
 ];
 
 const fontCache = new Map();
