@@ -34,10 +34,10 @@
     "webpack-dev-server": "^6.3.0"
   },
   "dependencies": {
-    "@azure/msal-browser": "^5.31.1",
-    "@opentelemetry/exporter-metrics-otlp-http": "0.222.0",
-    "@opentelemetry/resources": "^2.11.0",
-    "@opentelemetry/sdk-metrics": "^2.11.0",
+    "@azure/msal-browser": "^5.31.2",
+    "@opentelemetry/exporter-metrics-otlp-http": "0.302.0",
+    "@opentelemetry/resources": "3.1.2",
+    "@opentelemetry/sdk-metrics": "3.1.2",
     "@opentelemetry/semantic-conventions": "^1.45.0",
     "dompurify": "^3.5.1",
     "marked": "^18.4.2"
