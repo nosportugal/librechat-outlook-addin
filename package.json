@@ -1,11 +1,11 @@
 {
   "name": "librechat-outlook-addin",
-  "version": "0.6.2",
+  "version": "0.6.3",
   "description": "Outlook Add-in that sends emails to LibreChat for AI analysis",
   "main": "src/taskpane/taskpane.js",
   "packageManager": "npm@10.9.8",
   "engines": {
-    "node": ">=26.0.0",
+    "node": ">=26.15.1",
     "npm": ">=10"
   },
   "scripts": {
@@ -18,24 +18,24 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@vitest/coverage-v8": "^4.1.11",
+    "@vitest/coverage-v8": "^5.1.2",
     "copy-webpack-plugin": "^14.0.0",
-    "css-loader": "^7.1.2",
-    "dotenv": "^17.3.1",
-    "eslint": "^10.16.0",
-    "globals": "^17.11.0",
-    "html-webpack-plugin": "^5.6.0",
-    "jimp": "^1.6.1",
-    "jsdom": "^30.0.1",
+    "css-loader": "^7.1.5",
+    "dotenv": "^18.0.10",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0",
+    "html-webpack-plugin": "^5.6.8",
+    "jimp": "^2.3.1",
+    "jsdom": "^31.3.0",
     "style-loader": "^4.0.0",
-    "vitest": "^4.1.11",
-    "webpack": "^5.97.0",
-    "webpack-cli": "^5.1.4",
-    "webpack-dev-server": "^6.0.0"
+    "vitest": "^5.1.2",
+    "webpack": "^5.113.0",
+    "webpack-cli": "^7.3.3",
+    "webpack-dev-server": "^6.3.0"
   },
   "dependencies": {
     "@azure/msal-browser": "^5.31.1",
-    "@opentelemetry/exporter-metrics-otlp-http": "^0.302.0",
+    "@opentelemetry/exporter-metrics-otlp-http": "0.222.0",
     "@opentelemetry/resources": "^2.11.0",
     "@opentelemetry/sdk-metrics": "^2.11.0",
     "@opentelemetry/semantic-conventions": "^1.45.0",
